@@ -1,1 +1,1 @@
-{"version":2,"defects":[],"times":{"NoteTest::testCanCreateNote":0.048,"NoteTest::testValidTypes":0.006,"NoteTest::testValidEntityTypes":0.003,"NoteTest::testIsValid":0.012,"NoteTest::testToArray":0.001,"NoteTest::testFromArray":0.001,"NoteTest::testFluentInterface":0.001}}
+{"version":2,"defects":[],"times":{"NoteTest::testCanCreateNote":0.758,"NoteTest::testValidTypes":0.007,"NoteTest::testValidEntityTypes":0.008,"NoteTest::testIsValid":0.005,"NoteTest::testToArray":0.016,"NoteTest::testFromArray":0.006,"NoteTest::testFluentInterface":0.009}}
